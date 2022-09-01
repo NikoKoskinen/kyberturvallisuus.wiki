@@ -50,3 +50,7 @@ Miten usein riski todenäköisesti realisoituu esim:
 4. Useammin kuin vuosittain 4 pistettä
 
 ![Uhkakaavio drawio](https://user-images.githubusercontent.com/111054049/187872523-ae8e4a20-f63a-407c-b4b4-918dad156ed2.png)
+
+Organisaation ylinjohto määrittää hyväksyttävän riskin rajat, eli kuinka yleinen tai vaikutuksiltään suuri riski voidaan hyväksyä.
+
+
