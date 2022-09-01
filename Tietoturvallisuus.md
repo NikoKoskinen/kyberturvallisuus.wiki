@@ -1,0 +1,50 @@
+# Tietoturvan määritelmä
+
+Tietoturvan klassiseen määritelmään kuuluu 3 osa-aluetta:
+1. Luottamuksellisuus (Confidentality)
+2. Eheys(Integrity)
+3. Käytettävyys (Availability)
+
+Nykyisin ajatellaaa, että näiden lisäksi on huolehdittava myös:
+4. Pääsyn valvonnasta (Access control)
+5. Kiistämättömyydestä (Non repudiation)
+
+## Luottamuksellisuus
+Tiedot ovat vain niihin oikeutettujen henkilöiden käytössä.
+-> Käyttöoikeuksien hallinta
+
+## Eheys
+Tiedot ovat paikkansa pitäviä ja liittyvät toisiinsa oikealla tavalla.
+
+## Käytettävyys
+Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet tietovarastoihin eivät katkea liian pitkäksi ajaksi.
+
+## Pääsynvalvonta
+Ulkopuoliset henkilöt eivät pääse luvatta käyttämään leitteistoja tai tietoverkkoja.
+
+## Kiistämättömyys
+Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
+-> Lokijärjestelmät ja sähköinen tunnistus eli autentikaatio (Authentication)
+
+# Riskienhallinta
+Tietoturvallisuuden ylläpito on osa riskienhallintaa. Sihhen kuuluu riskien tunnistaminen (etsiminen, assesment), niiden vaikutusten arviointi
+(mitä vaikuttaa, jos vahinko tapahtuu) Sekä miten riskeihin reagoidaan. (counter measures)
+
+## Riski kartoitus
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit, potentiaaliset riskit ja tulevaisuus eli uhkakuvat.
+
+## Vaikutusten arviointi
+Mitä vahingon tapahtuminen aiheuttaa organisaatiolle. Luokitus apuna:
+
+* Hyväksyttävä riski -> ei vaikutusta toimintaan
+* Tavanoimainen riski -> haittaa toimintaa, taloudellisia menetyksiä
+* Sietämätön riski    -> toiminta keskeytyy tai päättyy kokonaan, suuria taloudellisia menetyksiä / konkurssi
+
+Luokitus voi olla moniportainen tai yksinkertaistetu, kuten edellä.
+
+## Riskin realisoitumisen todennäköisyys
+Miten usein riski todenäköisesti realisoituu esim:
+1. Äärimmäisen harvoin 0 pistettä
+2. Noin 5 vuoden sisällä 1 piste
+3. 1-2 vuoden välein 2 pistettä
+4. Useammin kuin vuosittain 3 pistettä
