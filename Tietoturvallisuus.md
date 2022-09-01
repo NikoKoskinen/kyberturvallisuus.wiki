@@ -58,3 +58,7 @@ Riskeihin voi ( ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavall
 * Hyväksytään riski, otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimäisen harvinainen.
 * Pienennetään riskiä, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
 * Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
+
+# Raseko:n tietojärjestelmät
+
+Rasekolla on n. 400 yksittäistä työasemaa, joitakin omia palvelimia sekä polveen sijoitettuja tietojärjestelmiä. Raseko:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
