@@ -53,4 +53,8 @@ Miten usein riski todenäköisesti realisoituu esim:
 
 Organisaation ylinjohto määrittää hyväksyttävän riskin rajat, eli kuinka yleinen tai vaikutuksiltään suuri riski voidaan hyväksyä.
 
-
+## Riskeihin varautuminen
+Riskeihin voi ( ainakin ISO standardien mukaan) reagoida ainoastaan 3:lla tavalla
+* Hyväksytään riski, otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimäisen harvinainen.
+* Pienennetään riskiä, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi -> varaudutaan
+* Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
