@@ -19,4 +19,7 @@ Palauttaminen:
 ### Miten hoidetaan varmistusten välillä lisätut tai muutetut tiedot
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
-1. Vikasietoisilla levy-alijärjestemillä -> *RAID* (redundant Array of Inexpensive Disks)
+1. Vikasietoisilla levy-alijärjestemillä -> *RAID* (redundant Array of Inexpensive Disks),
+esim peilaus (mirroring) tai kahdennus (duplexing)
+
+[RAID](https://en.wikipedia.org/wiki/Standard_RAID_levels)
