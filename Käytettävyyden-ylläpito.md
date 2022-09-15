@@ -27,3 +27,5 @@ esim peilaus (mirroring) tai kahdennus (duplexing)
 3. Tapahtumakäsittelyä (Transaction) tukevia tietokantoja käyttämällä: Tietokantaan tehdyt muutokset(CUD,Create,Update,Delete) kirjoitetaan tietokantatiedoston (database file) lisäksi erilliseen tapahtumalokitiedostoon ( transaction log) joka sijoitetaan erilliselle fyysiselle levylle tai palvelimelle kuin varsinainen tietokanta.
 
 Palautus: Täysvarmistus + viimeinen differentaalikopio / kaikki inkrementaalikopiot + häntäloki (tail log)
+
+** Palauttamista pitää säännöllisesti testata testiympäristössä **, varmistusmedian sisältö pitää myös verrata alkuperäseen mediaan -> verify
