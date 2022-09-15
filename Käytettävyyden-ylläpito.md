@@ -16,7 +16,7 @@ Palauttaminen:
 
 ** Inkrementaalivarmistukssa palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäisen inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä", mutta myös palautusaika yleensä pidempi kuin viimeisen differentaalivarmistuksen tekniikassa.
 
-### Miten hoidetaan varmistusten välillä lisätut tai muutetut tiedot
+### Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopioihin. Niiden säilymistä voidaan turvata:
 1. Vikasietoisilla levy-alijärjestemillä -> [RAID](https://en.wikipedia.org/wiki/Standard_RAID_levels) (redundant Array of Inexpensive Disks),
