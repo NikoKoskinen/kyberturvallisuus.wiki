@@ -12,6 +12,11 @@ Asennuksen initialisointitiedosto C:\Program Files\Microsoft SQL Server\150\Setu
 
 ## SQl server- palvelutilit
 Tietokantapalvelimen keskitettyä halluintaa varten luotiin seuraavat tunnukset:
+|Name	|Type	|Description|	
+|DBagent	|User		
+|DBAnalysis	|User		
+|DBintergration	|User		
+|DBServer	|User		
 
 
 ## Palomuuri
