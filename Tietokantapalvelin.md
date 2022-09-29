@@ -20,7 +20,7 @@ DBagent	| User | Hallinta-agentti
 DBAnalysis |	User | SQL Server Ananlysis Service		
 DBintergration | User |	SQL Intergration Servises (SIS)	
 DBServer |       User |	SQL server Database engine	
-
+         * Kaikkien palvelutunnusten salasana `Q2werty`.
 
 ## Palomuuri
 Tietoknatapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
