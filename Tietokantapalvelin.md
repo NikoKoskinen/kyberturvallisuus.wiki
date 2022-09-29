@@ -28,3 +28,14 @@ Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL server`, j
 ---
 
 [palomuuri asetus](https://github.com/RikuLehtonen97/kyberturvallisuus/blob/main/docs/SQL%20palomuuri%20asetus.txt)
+
+## SQL Server protokollat
+Palvelimella käytössä seuraavat protokollat:
+
+
+
+| Protocol Name | Status |
+|---|---|
+Shared Memory | Enabled
+Named Pipes | Enabled
+TCP/IP | Enabled
