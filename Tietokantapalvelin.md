@@ -23,4 +23,8 @@ DBServer |       User |	SQL server Database engine
          * Kaikkien palvelutunnusten salasana `Q2werty`.
 
 ## Palomuuri
-Tietoknatapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
+Tietokantapalvelimen paikalliseen palomuuriin on tehty sääntö `SQL server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
+
+---
+
+[palomuuri asetus](https://github.com/NikoKoskinen/kyberturvallisuus/blob/main/docs/SQL%20firewall.txt)
