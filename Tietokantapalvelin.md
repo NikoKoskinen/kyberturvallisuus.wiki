@@ -1,5 +1,7 @@
-Verkkoon on asennettu tietokantapalvelin *DBServer1, joka käyttää Microsoft SQL Server Standard 2019 tietokantamoottoria.
+### # Verkkoon on asennettu tietokantapalvelin *DBServer1, joka käyttää Microsoft SQL Server Standard 2019 tietokantamoottoria.
+
 ---
+
 asennus hakemisto/root: C:\Program Files\Microsoft SQL Server\
 
 Instance ID: MSSQLSERVER
@@ -14,10 +16,10 @@ Asennuksen initialisointitiedosto C:\Program Files\Microsoft SQL Server\150\Setu
 Tietokantapalvelimen keskitettyä halluintaa varten luotiin seuraavat tunnukset:
 | Name	| Type	| Description |
 |---|---|---|	
-DBagent	| User |		
-DBAnalysis |	User |		
-DBintergration | User |		
-DBServer |       User |		
+DBagent	| User | Hallinta-agentti		
+DBAnalysis |	User | SQL Server Ananlysis Service		
+DBintergration | User |	SQL Intergration Servises (SIS)	
+DBServer |       User |	SQL server Database engine	
 
 
 ## Palomuuri
