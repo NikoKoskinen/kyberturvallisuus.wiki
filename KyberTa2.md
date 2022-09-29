@@ -3,4 +3,4 @@
 ## VIrtuaaliympäristö
 Tietoturvallisuuden  ja tietosuojan harjoitukset tehdään VMware-virtuaaliympäristössä:
 
-![VMware verkko](https://github.com/NikoKoskinen/kyberturvallisuus/blob/main/docs/pics/Verkkoymp%C3%A4rist%C3%B6_update.png)
+![Verkkoympäristö_update](https://user-images.githubusercontent.com/111054049/192961817-fba0f692-6063-4c7e-9680-a822906c8acc.png)
